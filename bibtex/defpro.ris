@@ -1,13 +1,15 @@
-TY  - RPRT
-AU  - Author, Unknown
-TI  - Pricing the Arsenal: Defense-Procurement Shocks in Financial and Local Labor Markets
+TY  - JOUR
+AU  - Torul, Orhan
+TI  - Pricing the Arsenal: Defense Equities, Conflict News, and U.S. Appropriations
 PY  - 2026
-DO  - 10.2139/ssrn.6838888
+JO  - International Review of Financial Analysis
+N1  - Forthcoming
 UR  - https://orhantorul.com/research/defpro/
-KW  - Defense procurement
-KW  - local multipliers
-KW  - wage spillovers
-KW  - local projections
-KW  - cluster-robust inference.
-AB  - We assess local labor market responses to the post-March 2022 U.S. emergency defense procurement supplementals using a matched 61-county panel (2021Q1–2025Q3) from BLS QCEW, linked to Census QWI for worker-flow evidence. Counties with high procurement intensity exhibit a modest rise in non-manufacturing average weekly wages: about 0.34% (or $3.40 per week) at the median treated-county intensity (TWFE β = +0.0006; Wild Cluster Bootstrap p = 0.081; permutation p = 0.001). The pattern in QWI worker-flow data is consistent with a compositional channel: new-hire earnings rise in non-manufacturing and fall in manufacturing, while stable-employee earnings change little. Because the QWI data are aggregated at the county-by-sector level, however, they cannot fully separate compositional entry from changes in occupation mix, hours, or establishment composition. The headline wage spillover survives a pre-COVID placebo, recovery-trajectory controls, Honest-DiD sensitivity analysis, intensity winsorization, sector falsification, and same-sample 2SLS estimation with two predetermined defense-industrial-base instruments. Because pre-trends are formally rejected in our 2021–2025 window, identification relies on these sensitivity checks rather than on unconditional parallel trends. We find no robust effect on manufacturing employment or wages.
+L1  - https://orhantorul.com/defpro.pdf
+KW  - Defense equities
+KW  - Event study
+KW  - Geopolitical risk
+KW  - Government spending
+KW  - Appropriations
+AB  - Defense stocks rose sharply at Russia’s invasion of Ukraine and the October 2023 attack on Israel. I examine how much they outperformed explicit comparison portfolios and what that outperformance reveals about U.S. procurement news. Over three sessions, ten U.S. defense firms outperformed eleven rule-based federal contractors by 6.7 and 6.0 percentage points, and ten firms matched on size, market beta, revenue, and industry by 7.5 and 6.5 points. All four confidence intervals exclude zero under a model that allows event-period variance to change proportionally across firms while retaining historical covariance relationships. The differences remain after excluding firms whose quarterly results became tradable inside the invasion window. European producers’ estimated invasion response was larger, but neither regional difference is statistically clear under the proportional-scaling model. Reactions to five milestones of two standalone U.S. supplementals are also imprecisely estimated. The evidence establishes substantial estimated outperformance relative to the specified portfolios; its statistical significance depends on covariance assumptions. These comparisons do not isolate a U.S. procurement component.
 ER  - 
