@@ -4,13 +4,103 @@
 <generator uri="https://github.com/jekyll/jekyll">Jekyll</generator>
 <link rel="self" type="application/atom+xml" href="https://orhantorul.com/feed.xml" />
 <link rel="alternate" type="text/html" href="https://orhantorul.com" />
-<updated>2026-12-01T12:09:20+03:00</updated>
+<updated>2026-12-01T12:29:37+03:00</updated>
 <id>https://orhantorul.com/</id>
 <author>
   <name>Orhan Torul</name>
   <uri>https://orhantorul.com/</uri>
   <email>orhan.torul@bogazici.edu.tr</email>
 </author>
+
+
+<entry>
+  <title type="html"><![CDATA[A Rally Without a Receipt]]></title>
+  <link rel="alternate" type="text/html" href="https://orhantorul.com/defense-stocks-conflict-news/" />
+  <id>https://orhantorul.com/defense-stocks-conflict-news</id>
+  <published>2026-12-01T00:00:00+03:00</published>
+  <updated>2026-12-01T00:00:00+03:00</updated>
+  <author>
+    <name>Orhan Torul</name>
+    <uri>https://orhantorul.com</uri>
+    <email>orhan.torul@bogazici.edu.tr</email>
+  </author>
+  <content type="html">&lt;hr /&gt;
+
+&lt;p&gt;On 19 May 2022, the U.S. Senate passed a $40.1 billion aid package for Ukraine. President Biden signed it two days later, on a Saturday. If you had followed the ten U.S. defense firms in my study around the signing, you would have seen their shares gain about half a percentage point more than their usual relationship with the market would predict. For a bill of that size, it seems a modest reaction. Then again, what did investors learn on Saturday that they didn’t already know on Thursday? &lt;br /&gt; &lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;That question came up in my study of defense stocks around Russia’s full-scale invasion of Ukraine in February 2022 and the Hamas attack on Israel in October 2023. People in Ukraine and Israel experienced those days in terms a financial study can scarcely speak to. My question in &lt;a href=&quot;https://orhantorul.com/defpro.pdf&quot;&gt;&lt;em&gt;Pricing the Arsenal&lt;/em&gt;&lt;/a&gt;, recently accepted by the &lt;em&gt;International Review of Financial Analysis&lt;/em&gt;, is a narrow one. Both times, American arms producers gained considerably in the stock market. How much can we infer from those gains about the orders investors expected Washington to place?&lt;/p&gt;
+
+&lt;h3 id=&quot;a-comparison-for-lockheed-martin&quot;&gt;A Comparison for Lockheed Martin&lt;/h3&gt;
+
+&lt;p&gt;Take Lockheed Martin. It sells to the federal government, as do companies as different as McKesson and AT&amp;amp;T. It also makes complex equipment, as does Wabtec, which builds locomotives. If other federal contractors rose just as much as Lockheed Martin did, I’d hesitate to attribute its gain to defense. I’d have much the same reservation if a manufacturer like Wabtec did equally well. &lt;br /&gt; &lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;I made both comparisons for a group of ten U.S. defense firms: Lockheed Martin, Northrop Grumman, General Dynamics, L3Harris, Huntington Ingalls, RTX, Leidos, Textron, Kratos and AeroVironment. For the first, I used eleven companies that do substantial business with federal agencies outside the Pentagon. For the second, I paired each defense firm with a company in the same industry, taking account of size, sales and how closely its shares usually tracked the market. Wabtec was Lockheed Martin’s match. &lt;br /&gt; &lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;The October attack came on a Saturday, so the first U.S. trading session after it was Monday, 9 October. I took the returns for Friday, Monday and Tuesday and subtracted what each stock would ordinarily have earned given how the S&amp;amp;P 500 moved on those days. I used the same three-session window around the invasion. The ten defense firms beat their predicted returns by an average of 5.6 percentage points in February and 6.7 points in October. Here is how much further ahead they came out once I did the same calculation for the comparison firms.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: left&quot;&gt;How far ahead were the U.S. defense firms?&lt;/th&gt;
+      &lt;th style=&quot;text-align: right&quot;&gt;Invasion of Ukraine&lt;/th&gt;
+      &lt;th style=&quot;text-align: right&quot;&gt;Attack on Israel&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Compared with other federal contractors&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;6.7 points&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;6.0 points&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Compared with firms matched by industry and other traits&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;7.5 points&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;6.5 points&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;One detail worth noticing is that the February gaps are larger than the defense firms’ own 5.6-point gain. The other federal contractors fell about a point short of their predicted returns, and the industry matches fell nearly two points short. A reader looking only at the arms producers would miss that part of what happened that week. &lt;br /&gt; &lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;The gaps persist under several checks. They hold if I use an independent list of arms producers, measure predicted returns with a richer model, drop the defense firms one at a time, or leave out companies that announced quarterly earnings around the invasion. They also hold if I rebuild the industry matches using only financial information that companies had filed before the invasion. &lt;br /&gt; &lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;I’m more cautious about their statistical precision. Ten defense stocks give us ten observations, but on the day of an invasion they may move unusually closely together. All four gaps clear the usual statistical threshold if stocks become more volatile while retaining their historical pattern of moving together. A large shock shared by the whole defense sector could make those estimates less precise, and it would not need to be enormous. A shared shock with a standard deviation of two to three percentage points would be enough to make the gaps statistically indistinguishable from zero. The size of the gaps is well established; how certain we can be about them depends on how risk behaved during those weeks.&lt;/p&gt;
+
+&lt;h3 id=&quot;following-the-prospective-buyer&quot;&gt;Following the Prospective Buyer&lt;/h3&gt;
+
+&lt;p&gt;Germany offers one reason to be careful about assigning the gains to Washington. On the Sunday after the invasion, Chancellor Olaf Scholz announced a €100 billion fund for the German armed forces. Monday was the strongest day for the eight European arms producers in my sample. By 3 March they had gained about 32 percentage points over what their home markets would have predicted. The corresponding U.S. figure was 13 points. Several other announcements came that weekend, including new financial sanctions on Russia and the European Union’s decision to finance weapons for Ukraine, so I can’t put a number on the effect of Scholz’s speech alone. &lt;br /&gt; &lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;Over the shorter three-session window, the European producers also led in February, while the American firms led in October. There’s considerable uncertainty around both differences. Besides, a European company can fill an order paid for by the United States. I tried looking directly at each firm’s existing Pentagon contracts as a share of its sales. Firms with a bigger Pentagon business didn’t consistently gain more across the two events. &lt;br /&gt; &lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;Which brings me back to that Saturday signature. I examined five steps in the progress of two U.S. funding packages, from the signing in May 2022 to the passage and signing of a roughly $95 billion package for Ukraine, Israel and the Indo-Pacific in April 2024. None produced a statistically clear reaction in the defense portfolio, although the estimates leave room for gains of several percentage points. With ten stocks and three sessions, a reaction would have had to be roughly four to six points to stand a good chance of being detected. Individual companies had other news, too. When the Senate passed the second package in February 2024, the defense firms gained 2.4 points above their predicted returns. Two of them, Kratos and Leidos, reported quarterly earnings that day. Leave those two out and the gain is 0.2 points.&lt;/p&gt;
+
+&lt;h3 id=&quot;what-the-gains-can-and-cannot-tell-us&quot;&gt;What the Gains Can and Cannot Tell Us&lt;/h3&gt;
+
+&lt;p&gt;Economists have a reason to care about this beyond the defense industry. Government spending is often announced, debated and anticipated long before the money is spent, so the date of the spending itself is a poor guide to when the economy learned about it. Valerie Ramey has shown how much this timing matters for estimating the effects of government spending. Jonas Fisher and Ryan Peters proposed one response: use the stock returns of the largest military contractors to date when news about U.S. spending arrived. My study looks at two events rather than decades of data, and it does not test their approach. It does show how hard it is to read contractor gains as procurement news when a war and expectations of spending arrive at the same moment. &lt;br /&gt; &lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;Two more complications are worth keeping in mind. A stock can rise because investors expect higher profits, or because they are now willing to accept a lower return for holding it, and returns alone cannot tell the two apart. And the dollar amounts in the headlines are not the same thing as orders for arms producers. Congress approved about $174 billion for Ukraine in five measures between March 2022 and April 2024, but that total also covers economic and humanitarian aid and the operations of U.S. agencies. &lt;br /&gt; &lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;I would be quite willing to believe that investors anticipated more Pentagon orders when they first heard the news from Ukraine. The difficulty is putting a dollar figure on that belief. By late May 2022, we know what Congress had approved. We have much less to go on if we want to say how much of it investors had foreseen back in February, or which firms they expected to receive it.&lt;/p&gt;
+
+&lt;h3 id=&quot;references&quot;&gt;References&lt;/h3&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;a href=&quot;https://orhantorul.com/defpro.pdf&quot;&gt;Torul, O. (2026)&lt;/a&gt;. Pricing the Arsenal: Defense Equities, Conflict News, and U.S. Appropriations. &lt;em&gt;International Review of Financial Analysis&lt;/em&gt;, forthcoming.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;a href=&quot;https://doi.org/10.1111/j.1468-0297.2010.02355.x&quot;&gt;Fisher, J. D. M., &amp;amp; Peters, R. (2010)&lt;/a&gt;. Using Stock Returns to Identify Government Spending Shocks. &lt;em&gt;Economic Journal&lt;/em&gt;, 120(544), 414–436.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/qje/qjq008&quot;&gt;Ramey, V. A. (2011)&lt;/a&gt;. Identifying Government Spending Shocks: It’s All in the Timing. &lt;em&gt;Quarterly Journal of Economics&lt;/em&gt;, 126(1), 1–50.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;a href=&quot;https://doi.org/10.7910/DVN/G5OAKM&quot;&gt;Replication code and derived data&lt;/a&gt; are deposited at Harvard Dataverse.&lt;/p&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+  &lt;p&gt;&lt;a href=&quot;https://orhantorul.com/defense-stocks-conflict-news/&quot;&gt;A Rally Without a Receipt&lt;/a&gt; was originally published by Orhan Torul at &lt;a href=&quot;https://orhantorul.com&quot;&gt;Orhan Torul&lt;/a&gt; on December 01, 2026.&lt;/p&gt;</content>
+</entry>
 
 
 <entry>
