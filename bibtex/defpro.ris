@@ -1,15 +1,17 @@
 TY  - JOUR
 AU  - Torul, Orhan
 TI  - Pricing the Arsenal: Defense Equities, Conflict News, and U.S. Appropriations
-PY  - 2026
+PY  - 2027
 JO  - International Review of Financial Analysis
-N1  - Forthcoming
+VL  - 121
+SP  - 105555
+SN  - 1057-5219
+DO  - 10.1016/j.irfa.2026.105555
 UR  - https://orhantorul.com/research/defpro/
-L1  - https://orhantorul.com/defpro.pdf
 KW  - Defense equities
 KW  - Event study
 KW  - Geopolitical risk
 KW  - Government spending
 KW  - Appropriations
-AB  - Defense stocks rose sharply at Russia’s invasion of Ukraine and the October 2023 attack on Israel. I examine how much they outperformed explicit comparison portfolios and what that outperformance reveals about U.S. procurement news. Over three sessions, ten U.S. defense firms outperformed eleven rule-based federal contractors by 6.7 and 6.0 percentage points, and ten firms matched on size, market beta, revenue, and industry by 7.5 and 6.5 points. All four confidence intervals exclude zero under a model that allows event-period variance to change proportionally across firms while retaining historical covariance relationships. The differences remain after excluding firms whose quarterly results became tradable inside the invasion window. European producers’ estimated invasion response was larger, but neither regional difference is statistically clear under the proportional-scaling model. Reactions to five milestones of two standalone U.S. supplementals are also imprecisely estimated. The evidence establishes substantial estimated outperformance relative to the specified portfolios; its statistical significance depends on covariance assumptions. These comparisons do not isolate a U.S. procurement component.
+AB  - Defense stocks rose sharply at Russia’s invasion of Ukraine and the October 2023 attack on Israel. I examine how much they outperformed explicit comparison portfolios and what that outperformance reveals about U.S. procurement news. Over three sessions, ten U.S. defense firms outperformed eleven rule-based federal contractors by 6.7 and 6.0 percentage points, and ten firms matched on size, market beta, revenue, and industry by 7.5 and 6.5 points. All four confidence intervals exclude zero under a model that allows event-period variance to change proportionally across firms while retaining historical covariance relationships. The differences remain after excluding firms whose quarterly results became tradable inside the invasion window. European producers’ estimated invasion response was larger, but neither regional difference is statistically clear under the proportional-scaling model. Reactions to five milestones of two stand-alone U.S. supplementals are also imprecisely estimated. The evidence establishes substantial estimated outperformance relative to the specified portfolios; its statistical significance depends on covariance assumptions. These comparisons do not isolate a U.S. procurement component.
 ER  - 
