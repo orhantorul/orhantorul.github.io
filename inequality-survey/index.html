@@ -204,6 +204,97 @@
   </article>
 </div><!-- /#main -->
 
+
+<div class="reading-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" hidden
+  aria-label="Reading progress" data-read="min read" data-left="min left" data-done="Finished" data-pct="#%">
+  <div class="rp-row"><div class="rp-track"><div class="rp-fill"></div></div><div class="rp-pct"></div></div>
+  <div class="rp-label"></div>
+</div>
+<style>
+  .reading-progress { font-family: 'IBM Plex Sans', sans-serif; font-size: 13px; line-height: 1.3; color: #333332; font-variant-numeric: tabular-nums; background: #fff; }
+  .reading-progress[hidden] { display: none; }
+  .rp-row { display: flex; align-items: center; }
+  .rp-track { flex: 1; height: 12px; box-sizing: border-box; overflow: hidden; border: 1px solid #111; border-radius: 6px; }
+  .rp-fill { height: 100%; width: 0; background: #111; }
+  .rp-pct { width: 3em; text-align: right; }
+  .rp-label { margin-top: 6px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #6b6b6b; }
+  .rp-slot { max-width: 150px; margin-top: 24px; }
+  .rp-slot .reading-progress.is-pinned { position: fixed; top: 32px; }
+  .rp-strip { position: fixed; z-index: 10; top: 0; left: 0; right: 0; display: flex; align-items: center; padding: 9px 8.333%; border-bottom: 1px solid #ddd; visibility: hidden; opacity: 0; transition: opacity .2s, visibility .2s; }
+  .rp-strip.is-on { visibility: visible; opacity: 1; }
+  .rp-strip .rp-row { flex: 1; }
+  .rp-strip .rp-label { margin: 0 0 0 14px; white-space: nowrap; }
+
+  @media print { .reading-progress { display: none !important; } }
+</style>
+<script>
+(function () {
+  var box = document.querySelector('.reading-progress'), text = document.querySelector('.article-wrap'),
+      side = document.querySelector('.article-author-side');
+  if (!box || !text || !side) return;
+
+  // The text ends at the reference list, or at the byline footer if there is none.
+  var end = text.querySelector('footer'), heads = text.querySelectorAll('h2, h3, h4');
+  for (var i = 0; i < heads.length; i++) {
+    if (/^(references|referanslar|kaynakça)$/i.test(heads[i].textContent.trim())) { end = heads[i]; break; }
+  }
+  var range = document.createRange();
+  range.setStart(text, 0);
+  range.setEndBefore(end);
+  var words = (range.toString().match(/\S+/g) || []).length,
+      total = Math.max(1, Math.round(words / 230));
+
+  var fill = box.querySelector('.rp-fill'), pct = box.querySelector('.rp-pct'), label = box.querySelector('.rp-label'),
+      slot = document.createElement('div'), phone = window.matchMedia('(max-width: 599px)'), queued = false;
+  slot.className = 'rp-slot';
+  side.appendChild(slot);
+
+  function place() {
+    var strip = phone.matches;
+    box.classList.toggle('rp-strip', strip);
+    (strip ? document.body : slot).appendChild(box);
+    update();
+  }
+
+  function update() {
+    queued = false;
+    // 0% at the top of the page, 100% when the last line of the text is on screen.
+    var y = Math.max(0, window.pageYOffset),
+        distance = end.getBoundingClientRect().top + window.pageYOffset - window.innerHeight;
+    box.hidden = distance < 100;   // the whole post fits on the screen
+    if (box.hidden) return;
+
+    var p = Math.min(1, y / distance), n = p === 1 ? 100 : Math.min(99, Math.round(p * 100)),
+        words = p === 1 ? box.dataset.done
+          : n === 0 ? total + ' ' + box.dataset.read
+          : Math.ceil(total * (1 - p)) + ' ' + box.dataset.left;
+    fill.style.width = p * 100 + '%';
+    pct.textContent = box.dataset.pct.replace('#', n);
+    label.textContent = words;
+    box.setAttribute('aria-valuenow', n);
+    box.setAttribute('aria-valuetext', words);
+
+    if (phone.matches) {
+      box.style.width = slot.style.height = '';
+      box.classList.remove('is-pinned');
+      box.classList.toggle('is-on', text.getBoundingClientRect().top < 0);
+    } else {
+      slot.style.height = box.offsetHeight + 'px';
+      box.style.width = slot.clientWidth + 'px';
+      box.classList.toggle('is-pinned', slot.getBoundingClientRect().top < 32);
+    }
+  }
+
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue);
+  window.addEventListener('load', queue);
+  if (phone.addEventListener) phone.addEventListener('change', place); else phone.addListener(place);
+  place();
+})();
+</script>
+
+
 <div class="footer-wrap">
   <footer>
     <span>&copy; 2026 Orhan Torul. Powered by <a href="http://jekyllrb.com">Jekyll</a> using the <a href="http://mademistakes.com/minimal-mistakes/">Minimal Mistakes</a> theme.</span>
