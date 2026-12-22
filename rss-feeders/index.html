@@ -75,7 +75,7 @@
 
 <!--[if lt IE 9]><div class="browser-upgrade alert alert-info">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div><![endif]-->
 
-<div class="navigation-wrapper">
+<div class="navigation-wrapper" lang="en">
 	<div class="site-name">
 		<a href="https://orhantorul.com" aria-label="Orhan Torul — home"><img class="site-logo" src="https://orhantorul.com/images/ot-logo.svg" alt="Orhan Torul"></a>
 	</div><!-- /.site-name -->
@@ -133,6 +133,8 @@
       
         <h1><a href="https://orhantorul.com/rss-feeders/" rel="bookmark" title="RSS Feeders">RSS Feeders</a></h1>
       
+      <p class="post-date"><time datetime="2018-02-23">23 February 2018</time></p>
+      <style>.post-date { margin: -.5em 0 0; font-family: 'IBM Plex Sans', sans-serif; font-size: 13px; line-height: 1.4; color: #6b6b6b; }</style>
     </div><!--/ .headline-wrap -->
     <div class="article-wrap">
       <hr />
@@ -203,7 +205,7 @@ would like to recommend some economics blogs to those interested in the field. T
 
 
         </div>
-        <p class="byline"><strong>RSS Feeders</strong> was published on <time datetime="2018-02-23T00:00:00+03:00">February 23, 2018</time> by <a href="https://orhantorul.com" title="About Orhan Torul">Orhan Torul</a>.</p>
+        <p class="byline"><strong>RSS Feeders</strong> was published on <time datetime="2018-02-23">23 February 2018</time> by <a href="https://orhantorul.com" title="About Orhan Torul">Orhan Torul</a>.</p>
       </footer>
     </div><!-- /.article-wrap -->
   
@@ -211,7 +213,7 @@ would like to recommend some economics blogs to those interested in the field. T
 </div><!-- /#main -->
 
 
-<div class="reading-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" hidden
+<div class="reading-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" data-total="1" hidden
   aria-label="Reading progress" data-read="min read" data-left="min left" data-done="Finished" data-pct="#%">
   <div class="rp-row"><div class="rp-track"><div class="rp-fill"></div></div><div class="rp-pct"></div></div>
   <div class="rp-label"></div>
@@ -244,11 +246,7 @@ would like to recommend some economics blogs to those interested in the field. T
   for (var i = 0; i < heads.length; i++) {
     if (/^(references|referanslar|kaynakça)$/i.test(heads[i].textContent.trim())) { end = heads[i]; break; }
   }
-  var range = document.createRange();
-  range.setStart(text, 0);
-  range.setEndBefore(end);
-  var words = (range.toString().match(/\S+/g) || []).length,
-      total = Math.max(1, Math.round(words / 230));
+  var total = +box.dataset.total;
 
   var fill = box.querySelector('.rp-fill'), pct = box.querySelector('.rp-pct'), label = box.querySelector('.rp-label'),
       slot = document.createElement('div'), phone = window.matchMedia('(max-width: 599px)'), queued = false;
