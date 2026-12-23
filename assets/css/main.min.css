@@ -873,6 +873,8 @@ body{background-color:#ffffff;font-family:'Source Serif 4',serif;color:#333332;}
 .post .article-wrap>table th:last-child,.post .article-wrap>table td:last-child{padding-right:0;}
 .post .article-wrap>table thead th{border-bottom:1px solid #333332;vertical-align:bottom;}
 .post .article-wrap>table tbody tr:last-child td{border-bottom:0;}
+.spaced-lines p,.spaced-lines p+p{margin:0 0 .65em;text-indent:0;}
+.spaced-lines p:last-child{margin-bottom:0;}
 .lightbox{display:none;position:fixed;top:0;left:0;width:100%;height:100%;z-index:1000;background:rgba(0, 0, 0, 0.85);align-items:center;justify-content:center;padding:4%;box-sizing:border-box;}.lightbox.is-open{display:flex;}
 .lightbox__figure{margin:0;max-width:90%;max-height:90%;text-align:center;}
 .lightbox__img{display:block;max-width:100%;max-height:80vh;margin:0 auto;box-shadow:0 2px 24px rgba(0, 0, 0, 0.5);background:#fff;}
